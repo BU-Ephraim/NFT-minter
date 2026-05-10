@@ -1,0 +1,20 @@
+[package]
+name = "nft_minter"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+anchor-lang = "0.30"
+anchor-spl = "0.30"
+mpl-core = "0.7"
+solana-program = "1.17"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = true

@@ -1,0 +1,31 @@
+{
+  "name": "nft_minter",
+  "version": "0.1.0",
+  "description": "Solana NFT minter for soulbound tokens using Anchor and Metaplex Core",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "license": "MIT",
+  "scripts": {
+    "build": "anchor build",
+    "test": "anchor test --skip-local-validator",
+    "test-local": "anchor test",
+    "deploy": "anchor deploy",
+    "clean": "anchor clean"
+  },
+  "dependencies": {
+    "@metaplex-foundation/mpl-core": "^0.7.0",
+    "@metaplex-foundation/umi": "^0.9.9",
+    "@metaplex-foundation/umi-bundle-defaults": "^0.9.9",
+    "@solana/web3.js": "^1.90.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "@types/mocha": "^10.0.6",
+    "anchor-client": "^0.30.0",
+    "mocha": "^10.2.0",
+    "prettier": "^3.0.0",
+    "ts-mocha": "^10.0.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.3.0"
+  }
+}

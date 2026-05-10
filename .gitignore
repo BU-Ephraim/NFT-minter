@@ -1,0 +1,29 @@
+# Ignore common dependencies
+node_modules/
+target/
+dist/
+
+# Ignore build artifacts
+*.so
+*.dylib
+*.dll
+*.exe
+
+# Ignore development environment
+.DS_Store
+.env
+.env.local
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+*.log
+
+# Ignore Solana-specific
+.solana/
+validator.log
+ledger/
+
+# Anchor-specific
+.anchor/
